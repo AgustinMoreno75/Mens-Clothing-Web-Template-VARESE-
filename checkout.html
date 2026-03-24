@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | VARESE Menswear</title>
+    <meta name="description" content="Finaliza tu compra en VARESE Menswear con un checkout elegante, claro y optimizado.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="checkout-page">
+    <header class="site-header is-scrolled">
+        <div class="header-topline">
+            <p>Bahia Blanca, Buenos Aires | Compra segura</p>
+            <span aria-hidden="true"></span>
+            <p class="header-slogan">Estilo clasico. Hombre moderno.</p>
+        </div>
+
+        <div class="nav-shell">
+            <a href="index.html#home" class="brand" aria-label="VARESE Menswear - Volver al inicio">
+                <span class="brand-mark">VARESE</span>
+                <span class="brand-sub">Menswear</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Navegacion de checkout">
+                <ul>
+                    <li><a href="index.html#coleccion" class="active">Tienda</a></li>
+                    <li><a href="index.html#nosotros">Marca</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="index.html#coleccion" class="nav-cta">Seguir comprando</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="checkout-shell">
+            <section class="checkout-panel" aria-label="Formulario de checkout">
+                <div class="checkout-hero">
+                    <p class="checkout-kicker">Checkout seguro</p>
+                    <h1>Finaliza tu compra con una experiencia limpia Y rapida.</h1>
+                    <p>Completa tus datos, elige envio y metodo de pago. Tu seleccion se mantiene guardada para que no pierdas el progreso al recargar.</p>
+                </div>
+
+                <form id="checkout-form" class="checkout-form">
+                    <section class="checkout-block" aria-labelledby="datos-personales">
+                        <h2 id="datos-personales">Datos personales</h2>
+                        <div class="checkout-grid">
+                            <div class="checkout-field">
+                                <label for="nombre">Nombre</label>
+                                <input id="nombre" name="nombre" type="text" autocomplete="given-name" required>
+                            </div>
+                            <div class="checkout-field">
+                                <label for="apellido">Apellido</label>
+                                <input id="apellido" name="apellido" type="text" autocomplete="family-name" required>
+                            </div>
+                            <div class="checkout-field full">
+                                <label for="email">Correo electronico</label>
+                                <input id="email" name="email" type="email" autocomplete="email" required>
+                                <p class="field-feedback" id="email-feedback" aria-live="polite"></p>
+                            </div>
+                            <div class="checkout-field">
+                                <label for="telefono">Telefono</label>
+                                <input id="telefono" name="telefono" type="tel" autocomplete="tel" required>
+                                <p class="field-feedback" id="telefono-feedback" aria-live="polite"></p>
+                            </div>
+                            <div class="checkout-field">
+                                <label for="dni">DNI</label>
+                                <input id="dni" name="dni" type="text" inputmode="numeric" required>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="checkout-block" aria-labelledby="entrega">
+                        <h2 id="entrega">Entrega</h2>
+                        <div class="choice-grid">
+                            <label class="delivery-option">
+                                <input type="radio" name="delivery" value="pickup" checked>
+                                <span>Retiro</span>
+                                <strong>Retiro en tienda</strong>
+                                <p>Bahia Blanca, coordinacion inmediata y costo sin cargo.</p>
+                            </label>
+                            <label class="delivery-option">
+                                <input type="radio" name="delivery" value="shipping">
+                                <span>Envio</span>
+                                <strong>Envio a domicilio</strong>
+                                <p>Entrega en Bahia Blanca y alrededores con seguimiento.</p>
+                            </label>
+                        </div>
+
+                        <div class="checkout-grid" id="shipping-fields">
+                            <div class="checkout-field full">
+                                <label for="direccion">Direccion</label>
+                                <input id="direccion" name="direccion" type="text" autocomplete="street-address">
+                            </div>
+                            <div class="checkout-field">
+                                <label for="ciudad">Ciudad</label>
+                                <input id="ciudad" name="ciudad" type="text" autocomplete="address-level2">
+                            </div>
+                            <div class="checkout-field">
+                                <label for="codigo-postal">Codigo postal</label>
+                                <input id="codigo-postal" name="codigo-postal" type="text" autocomplete="postal-code">
+                            </div>
+                            <div class="checkout-field full">
+                                <label for="notas">Notas del pedido</label>
+                                <textarea id="notas" name="notas" placeholder="Indicaciones de entrega, preferencia horaria, detalles adicionales..."></textarea>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="checkout-block" aria-labelledby="pago">
+                        <h2 id="pago">Pago</h2>
+                        <div class="choice-grid">
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="card" checked>
+                                <span>Pago online</span>
+                                <strong>Tarjeta</strong>
+                                <p>Visa, MasterCard y cuotas bancarias disponibles.</p>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="transfer">
+                                <span>Transferencia</span>
+                                <strong>Transferencia bancaria</strong>
+                                <p>Recibe datos al confirmar y envia comprobante.</p>
+                            </label>
+                        </div>
+
+                        <div class="checkout-grid" id="card-fields">
+                            <div class="checkout-field full">
+                                <label for="titular">Titular de la tarjeta</label>
+                                <input id="titular" name="titular" type="text" autocomplete="cc-name">
+                            </div>
+                            <div class="checkout-field full">
+                                <label for="numero">Numero de tarjeta</label>
+                                <input id="numero" name="numero" type="text" inputmode="numeric" autocomplete="cc-number">
+                                <p class="field-feedback" id="numero-feedback" aria-live="polite"></p>
+                            </div>
+                            <div class="checkout-field">
+                                <label for="vencimiento">Vencimiento</label>
+                                <input id="vencimiento" name="vencimiento" type="text" placeholder="MM/AA" autocomplete="cc-exp">
+                                <p class="field-feedback" id="vencimiento-feedback" aria-live="polite"></p>
+                            </div>
+                            <div class="checkout-field">
+                                <label for="cvv">CVV</label>
+                                <input id="cvv" name="cvv" type="text" inputmode="numeric" autocomplete="cc-csc">
+                                <p class="field-feedback" id="cvv-feedback" aria-live="polite"></p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <p class="checkout-note">Al confirmar, generaremos tu pedido y limpiaremos el carrito actual para dejar lista una nueva compra.</p>
+
+                    <button class="checkout-submit" type="submit">Confirmar pedido</button>
+                </form>
+
+                <div id="checkout-success" class="checkout-success" hidden></div>
+            </section>
+
+            <aside class="checkout-summary" aria-label="Resumen del pedido">
+                <div class="summary-head">
+                    <p class="checkout-kicker">Resumen</p>
+                    <h2>Tu pedido</h2>
+                    <p>Revisa prendas, cantidades y total antes de confirmar la compra.</p>
+                </div>
+
+                <div id="checkout-empty-state" class="checkout-empty-state" hidden>
+                    Tu carrito no tiene productos. Vuelve a la tienda para agregar prendas antes de continuar.
+                </div>
+
+                <div id="checkout-items" class="checkout-items"></div>
+
+                <div class="checkout-totals">
+                    <div class="checkout-total-row">
+                        <span>Subtotal</span>
+                        <strong id="checkout-subtotal">$0</strong>
+                    </div>
+                    <div class="checkout-total-row">
+                        <span>Envio estimado</span>
+                        <strong id="checkout-shipping">Gratis</strong>
+                    </div>
+                    <div class="checkout-total-row grand-total">
+                        <span>Total</span>
+                        <strong id="checkout-total">$0</strong>
+                    </div>
+                </div>
+
+                <a href="index.html#coleccion" class="checkout-return">Volver a la tienda</a>
+            </aside>
+        </div>
+    </main>
+
+    <script src="js/checkout.js"></script>
+</body>
+</html>
